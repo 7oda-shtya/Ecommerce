@@ -21,9 +21,9 @@
 	},
 	"scripts": {
 		"start": "react-scripts start",
-		"build": "DISABLE_ESLINT_PLUGIN=true react-scripts build",
+		"build": "CI=false react-scripts build",
 		"test": "react-scripts test",
-		"eject": "react-scripts everted"
+		"eject": "react-scripts eject"
 	},
 	"eslintConfig": {
 		"extends": [
